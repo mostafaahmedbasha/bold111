@@ -1,0 +1,56 @@
+[
+  {
+    "slug": "about",
+    "title": { "ar": "من نحن", "en": "About" },
+    "updated": "2026-12-21",
+    "body": {
+      "ar": "نص تجريبي — عدّله من صفحة الأدمن.\n\nBOLD علامة ملابس مصرية بدأت بهودي واحد وقَصّة واحدة. كل قطعة بنعملها بتتصمم في القاهرة وبتتصنع في ورشة صغيرة بنتعامل معاها من أول يوم.\n\nبنشتغل على حاجتين بس: الخامة والقَصّة. قماشنا قطن مبطن من ٣٥٠ لـ ٤٢٠ جرام، ومقاساتنا مبنية على قياسات حقيقية مش على جدول جاهز.\n\nمفيش مواسم ومفيش تخفيضات وهمية. لما القطعة تخلص، بنكتب إنها خلصت.",
+      "en": "Sample text — edit me from the admin page.\n\nBOLD is an Egyptian clothing label that started with one hoodie and one cut. Everything is designed in Cairo and made in a small workshop we have worked with since day one.\n\nWe work on two things only: the fabric and the cut. Our fleece runs from 350 to 420 gsm, and the sizing is built from real measurements, not a copied chart.\n\nNo seasons and no fake discounts. When a piece sells out, we say it sold out."
+    }
+  },
+  {
+    "slug": "shipping",
+    "title": { "ar": "الشحن والاستبدال", "en": "Shipping & Exchange" },
+    "updated": "2026-12-21",
+    "body": {
+      "ar": "نص تجريبي — عدّله من صفحة الأدمن.\n\nبنشحن لكل محافظات مصر خلال ٢ إلى ٤ أيام عمل من تأكيد الطلب على واتساب.\n\nالشحن بـ {fee} لكل الطلبات، ومجاني للطلبات فوق {freeThreshold}.\n\nالدفع عند الاستلام. بتدفع للمندوب لما الطلب يوصلك، ومفيش أي دفع أونلاين.\n\nالاستبدال خلال ١٤ يوم من الاستلام، بشرط إن التاج لسه موجود والقطعة ما اتغسلتش. كلّمنا على {whatsapp}.",
+      "en": "Sample text — edit me from the admin page.\n\nWe ship across Egypt in 2 to 4 working days from the moment your order is confirmed on WhatsApp.\n\nShipping is {fee} on every order, and free above {freeThreshold}.\n\nCash on delivery. You pay the courier when the order arrives; there is no online payment.\n\nExchanges within 14 days of delivery, with the tag still attached and the piece unworn and unwashed. Message us on {whatsapp}."
+    }
+  },
+  {
+    "slug": "returns",
+    "title": { "ar": "الاسترجاع", "en": "Returns" },
+    "updated": "2026-12-21",
+    "body": {
+      "ar": "نص تجريبي — عدّله من صفحة الأدمن.\n\nلو القطعة وصلتك فيها عيب أو المقاس غلط من ناحيتنا، بنستبدلها أو بنرجّع فلوسك كاملة.\n\nالاسترجاع خلال ١٤ يوم من الاستلام. القطعة لازم تكون ما اتغسلتش والتاج موجود.\n\nابعتلنا على {whatsapp} بصورة للقطعة ورقم الطلب، وهنرتب الاستلام.\n\nالشحن في حالة الاسترجاع بسبب تغيير رأي العميل بيكون على العميل.",
+      "en": "Sample text — edit me from the admin page.\n\nIf a piece arrives faulty, or the size we sent is not the size you ordered, we replace it or refund you in full.\n\nReturns within 14 days of delivery. The piece must be unworn, unwashed and still tagged.\n\nMessage {whatsapp} with a photo of the piece and your order number and we will arrange the pickup.\n\nShipping for change-of-mind returns is paid by the customer."
+    }
+  },
+  {
+    "slug": "privacy",
+    "title": { "ar": "الخصوصية", "en": "Privacy" },
+    "updated": "2026-12-21",
+    "body": {
+      "ar": "نص تجريبي — عدّله من صفحة الأدمن.\n\nإحنا بناخد منك الاسم والعنوان ورقم الموبايل بس، وبنستخدمهم في حاجة واحدة: إن الطلب يوصلك.\n\nمفيش دفع أونلاين على الموقع، فمفيش بيانات كروت بتتخزن عندنا.\n\nالسلة والمفضلة بيتخزنوا في المتصفح بتاعك (localStorage) ومش بيتبعتوا لأي حد.\n\nلو حابب نمسح بياناتك، كلّمنا على {whatsapp} وهنمسحها.",
+      "en": "Sample text — edit me from the admin page.\n\nWe take your name, address and phone number and use them for one thing: getting your order to you.\n\nThere is no online payment on this site, so no card details are ever stored.\n\nCart and wishlist live in your own browser (localStorage) and are not sent anywhere.\n\nIf you want your details removed, message {whatsapp} and we will delete them."
+    }
+  },
+  {
+    "slug": "terms",
+    "title": { "ar": "الشروط والأحكام", "en": "Terms" },
+    "updated": "2026-12-21",
+    "body": {
+      "ar": "نص تجريبي — عدّله من صفحة الأدمن.\n\nالطلب بيتأكد لما نرد عليك على واتساب ونأكد المقاس واللون والعنوان.\n\nالأسعار بالجنيه المصري وبتشمل الضريبة. سعر الشحن بيظهر في السلة قبل تأكيد الطلب.\n\nلو المقاس اللي طلبته خلص بين التأكيد والتجهيز، بنكلّمك على واتساب قبل ما نشحن.\n\nصور المنتجات بتوضح اللون والمقاس بأقصى دقة ممكنة، وفرق بسيط في درجة اللون ممكن يحصل حسب الشاشة.",
+      "en": "Sample text — edit me from the admin page.\n\nAn order is confirmed once we reply on WhatsApp and confirm size, colour and address.\n\nPrices are in Egyptian pounds and include tax. Shipping is shown in the cart before you confirm.\n\nIf a size sells out between confirmation and packing, we call you on WhatsApp before shipping.\n\nProduct photos show colour and fit as accurately as we can; small differences in shade can happen from screen to screen."
+    }
+  },
+  {
+    "slug": "contact",
+    "title": { "ar": "تواصل معنا", "en": "Contact" },
+    "updated": "2026-12-21",
+    "body": {
+      "ar": "نص تجريبي — عدّله من صفحة الأدمن.\n\nأسرع طريقة للتواصل هي واتساب: {whatsapp}.\n\nبنرد من ١٠ صباحًا لـ ١٠ مساءً، السبت للخميس.\n\nللطلبات الكبيرة أو التعاون: ابعتلنا على نفس الرقم وهنحوّلك للمسؤول.\n\nالعنوان: القاهرة، مصر.",
+      "en": "Sample text — edit me from the admin page.\n\nThe fastest way to reach us is WhatsApp: {whatsapp}.\n\nWe reply from 10am to 10pm, Saturday to Thursday.\n\nFor bulk orders or collaborations, message the same number and we will pass you to the right person.\n\nAddress: Cairo, Egypt."
+    }
+  }
+]

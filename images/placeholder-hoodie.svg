@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 750" width="600" height="750" role="img">
+  <rect width="600" height="750" fill="#1c1c20"/>
+  <g fill="none" stroke="#8b8f98" stroke-width="3" stroke-dasharray="10 9" stroke-linejoin="round">
+    <path d="M238 268 C238 182 266 142 300 142 C334 142 362 182 362 268"/>
+    <rect x="168" y="204" width="64" height="320" rx="20" transform="rotate(7 196 210)"/>
+    <rect x="368" y="204" width="64" height="320" rx="20" transform="rotate(-7 404 210)"/>
+    <path d="M186 200 C186 196 190 194 194 194 L406 194 C410 194 414 196 414 200 L414 628 C414 640 406 648 394 648 L206 648 C194 648 186 640 186 628 Z"/>
+  </g>
+  <text x="300" y="706" text-anchor="middle" font-family="Cairo, Arial, sans-serif" font-size="16" fill="#8b8f98">BOLD</text>
+</svg>

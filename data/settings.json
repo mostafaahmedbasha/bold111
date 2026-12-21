@@ -1,0 +1,38 @@
+{
+  "brand": {
+    "name": "BOLD",
+    "tagline": { "ar": "علامة ملابس", "en": "Clothing Brand" }
+  },
+  "logoImage": "",
+  "whatsapp": {
+    "number": "201270575593",
+    "message": {
+      "ar": "أهلاً BOLD، عايز أسأل على الهوديز.",
+      "en": "Hi BOLD, I have a question about the hoodies."
+    }
+  },
+  "announcement": {
+    "enabled": true,
+    "items": [
+      { "ar": "شحن مجاني للطلبات فوق ١٥٠٠ ج.م", "en": "Free shipping on orders over 1,500 EGP" },
+      { "ar": "الدفع عند الاستلام في كل المحافظات", "en": "Cash on delivery across Egypt" },
+      { "ar": "استبدال خلال ١٤ يوم", "en": "14-day exchange" }
+    ]
+  },
+  "shipping": { "freeThreshold": 1500, "fee": 60 },
+  "currency": { "ar": "ج.م", "en": "EGP" },
+  "categories": [
+    { "id": "oversized", "name": { "ar": "أوفر سايز", "en": "Oversized" }, "image": "images/categories/oversized.svg" },
+    { "id": "boxy", "name": { "ar": "بوكسي", "en": "Boxy" }, "image": "images/categories/boxy.svg" },
+    { "id": "zip", "name": { "ar": "زيب", "en": "Zip" }, "image": "images/categories/zip.svg" },
+    { "id": "classic", "name": { "ar": "كلاسيك", "en": "Classic" }, "image": "images/categories/classic.svg" }
+  ],
+  "social": {
+    "instagram": "https://www.instagram.com/",
+    "tiktok": "https://www.tiktok.com/",
+    "facebook": ""
+  },
+  "tracking": { "metaPixel": "", "tiktokPixel": "" },
+  "showMadeIn": true,
+  "updated": "2026-12-21"
+}

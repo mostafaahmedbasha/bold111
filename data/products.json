@@ -1,0 +1,230 @@
+[
+  {
+    "id": "oversized-noir",
+    "category": "oversized",
+    "name": { "ar": "هودي أوفر سايز نوار", "en": "Oversized Noir Hoodie" },
+    "desc": {
+      "ar": "هودي أوفر سايز بقَصّة واسعة وكتف مسدول، قطن مبطن ٤٠٠ جرام، طبعة BOLD صغيرة على الصدر. مصمم يتلبس واسع من غير ما يبقى مبلبس.",
+      "en": "An oversized hoodie with a wide body and dropped shoulder in 400gsm brushed cotton, small BOLD chest print. Cut to sit loose without swallowing you."
+    },
+    "price": 720,
+    "compareAt": 850,
+    "featured": 10,
+    "created": "2026-12-18",
+    "new": true,
+    "soldOut": false,
+    "sizes": ["S", "M", "L", "XL", "XXL"],
+    "soldOutSizes": ["S"],
+    "colors": [
+      { "id": "black", "name": { "ar": "أسود", "en": "Black" }, "hex": "#151517", "images": ["images/products/oversized-noir-black-1.svg", "images/products/oversized-noir-black-2.svg", "images/products/oversized-noir-black-3.svg"] },
+      { "id": "silver", "name": { "ar": "سيلفر", "en": "Silver" }, "hex": "#b9bcc4", "images": ["images/products/oversized-noir-silver-1.svg", "images/products/oversized-noir-silver-2.svg", "images/products/oversized-noir-silver-3.svg"] },
+      { "id": "white", "name": { "ar": "أبيض", "en": "White" }, "hex": "#f2f2f2", "images": ["images/products/oversized-noir-white-1.svg", "images/products/oversized-noir-white-2.svg", "images/products/oversized-noir-white-3.svg"] }
+    ],
+    "fabric": { "ar": "قطن مبطن ٤٠٠ جرام — ٨٠٪ قطن، ٢٠٪ بوليستر", "en": "400gsm brushed fleece — 80% cotton, 20% polyester" },
+    "fit": { "ar": "أوفر سايز — خد مقاسك الطبيعي أو أصغر لو عايزه أقل واسع", "en": "Oversized — take your usual size, size down for a closer fit" },
+    "sizeChart": [
+      { "size": "S", "chest": 112, "length": 66, "sleeve": 58 },
+      { "size": "M", "chest": 118, "length": 68, "sleeve": 60 },
+      { "size": "L", "chest": 124, "length": 70, "sleeve": 62 },
+      { "size": "XL", "chest": 130, "length": 72, "sleeve": 64 },
+      { "size": "XXL", "chest": 136, "length": 74, "sleeve": 66 }
+    ]
+  },
+  {
+    "id": "oversized-cloud",
+    "category": "oversized",
+    "name": { "ar": "هودي أوفر سايز كلاود", "en": "Oversized Cloud Hoodie" },
+    "desc": {
+      "ar": "نفس قَصّة الأوفر سايز الواسعة بلون أوف وايت هادي، مع حرف BOLD مطرّز على الكم. خفيف على الجسم ودافي في نفس الوقت.",
+      "en": "The same wide oversized cut in a quiet off-white, with an embroidered BOLD mark on the sleeve. Light on the body, still warm."
+    },
+    "price": 690,
+    "featured": 8,
+    "created": "2026-12-14",
+    "soldOut": false,
+    "sizes": ["S", "M", "L", "XL", "XXL"],
+    "soldOutSizes": [],
+    "colors": [
+      { "id": "white", "name": { "ar": "أوف وايت", "en": "Off white" }, "hex": "#f2f2f2", "images": ["images/products/oversized-cloud-white-1.svg", "images/products/oversized-cloud-white-2.svg", "images/products/oversized-cloud-white-3.svg"] },
+      { "id": "beige", "name": { "ar": "بيج", "en": "Beige" }, "hex": "#cdbfa6", "images": ["images/products/oversized-cloud-beige-1.svg", "images/products/oversized-cloud-beige-2.svg", "images/products/oversized-cloud-beige-3.svg"] }
+    ],
+    "fabric": { "ar": "قطن مبطن ٤٠٠ جرام — ١٠٠٪ قطن", "en": "400gsm brushed fleece — 100% cotton" },
+    "fit": { "ar": "أوفر سايز", "en": "Oversized" },
+    "sizeChart": [
+      { "size": "S", "chest": 112, "length": 66, "sleeve": 58 },
+      { "size": "M", "chest": 118, "length": 68, "sleeve": 60 },
+      { "size": "L", "chest": 124, "length": 70, "sleeve": 62 },
+      { "size": "XL", "chest": 130, "length": 72, "sleeve": 64 },
+      { "size": "XXL", "chest": 136, "length": 74, "sleeve": 66 }
+    ]
+  },
+  {
+    "id": "boxy-graphite",
+    "category": "boxy",
+    "name": { "ar": "هودي بوكسي جرافيت", "en": "Boxy Graphite Hoodie" },
+    "desc": {
+      "ar": "بوكسي بقَصّة مربعة وطول أقصر شوية، قماش ٣٨٠ جرام، جيب أمامي مخفي وطبعة صغيرة على الضهر. أحسن اختيار تحت الجاكيت.",
+      "en": "A boxy square cut with a slightly shorter body in 380gsm fleece, hidden front pocket and a small back print. Built to sit under a jacket."
+    },
+    "price": 650,
+    "featured": 9,
+    "created": "2026-12-16",
+    "new": true,
+    "soldOut": false,
+    "sizes": ["S", "M", "L", "XL", "XXL"],
+    "soldOutSizes": ["XXL"],
+    "colors": [
+      { "id": "black", "name": { "ar": "أسود", "en": "Black" }, "hex": "#151517", "images": ["images/products/boxy-graphite-black-1.svg", "images/products/boxy-graphite-black-2.svg", "images/products/boxy-graphite-black-3.svg"] },
+      { "id": "navy", "name": { "ar": "كحلي", "en": "Navy" }, "hex": "#1f2a44", "images": ["images/products/boxy-graphite-navy-1.svg", "images/products/boxy-graphite-navy-2.svg", "images/products/boxy-graphite-navy-3.svg"] },
+      { "id": "silver", "name": { "ar": "رمادي فاتح", "en": "Light grey" }, "hex": "#b9bcc4", "images": ["images/products/boxy-graphite-silver-1.svg", "images/products/boxy-graphite-silver-2.svg", "images/products/boxy-graphite-silver-3.svg"] }
+    ],
+    "fabric": { "ar": "قطن مبطن ٣٨٠ جرام — ٨٠٪ قطن، ٢٠٪ بوليستر", "en": "380gsm brushed fleece — 80% cotton, 20% polyester" },
+    "fit": { "ar": "بوكسي — واسع من الجسم وأقصر في الطول", "en": "Boxy — wide through the body, shorter in length" },
+    "sizeChart": [
+      { "size": "S", "chest": 110, "length": 62, "sleeve": 56 },
+      { "size": "M", "chest": 116, "length": 64, "sleeve": 58 },
+      { "size": "L", "chest": 122, "length": 66, "sleeve": 60 },
+      { "size": "XL", "chest": 128, "length": 68, "sleeve": 62 },
+      { "size": "XXL", "chest": 134, "length": 70, "sleeve": 64 }
+    ]
+  },
+  {
+    "id": "boxy-sand",
+    "category": "boxy",
+    "name": { "ar": "هودي بوكسي ساند", "en": "Boxy Sand Hoodie" },
+    "desc": {
+      "ar": "بوكسي بلون بيج رملي، نفس القَصّة المربعة، وخامة ٣٨٠ جرام ناعمة من جوه. الألوان الترابية بقت جزء من الهوية.",
+      "en": "Boxy in sand beige, same square cut, in a soft 380gsm fleece brushed inside. The earthy tones are part of the identity now."
+    },
+    "price": 650,
+    "featured": 6,
+    "created": "2026-12-08",
+    "soldOut": false,
+    "sizes": ["S", "M", "L", "XL"],
+    "soldOutSizes": ["S"],
+    "colors": [
+      { "id": "beige", "name": { "ar": "بيج", "en": "Beige" }, "hex": "#cdbfa6", "images": ["images/products/boxy-sand-beige-1.svg", "images/products/boxy-sand-beige-2.svg", "images/products/boxy-sand-beige-3.svg"] },
+      { "id": "white", "name": { "ar": "أبيض", "en": "White" }, "hex": "#f2f2f2", "images": ["images/products/boxy-sand-white-1.svg", "images/products/boxy-sand-white-2.svg", "images/products/boxy-sand-white-3.svg"] }
+    ],
+    "fabric": { "ar": "قطن مبطن ٣٨٠ جرام — ١٠٠٪ قطن", "en": "380gsm brushed fleece — 100% cotton" },
+    "fit": { "ar": "بوكسي", "en": "Boxy" },
+    "sizeChart": [
+      { "size": "S", "chest": 110, "length": 62, "sleeve": 56 },
+      { "size": "M", "chest": 116, "length": 64, "sleeve": 58 },
+      { "size": "L", "chest": 122, "length": 66, "sleeve": 60 },
+      { "size": "XL", "chest": 128, "length": 68, "sleeve": 62 }
+    ]
+  },
+  {
+    "id": "zip-steel",
+    "category": "zip",
+    "name": { "ar": "هودي زيب ستيل", "en": "Zip Steel Hoodie" },
+    "desc": {
+      "ar": "زيب كامل بسحّاب معدني ثقيل، قَصّة عادية مش واسعة أوي، وقماش ٤٢٠ جرام. يتلبس مفتوح أو مقفول.",
+      "en": "A full zip with a heavy metal puller, a regular (not oversized) cut and 420gsm fleece. Wears well open or closed."
+    },
+    "price": 780,
+    "compareAt": 890,
+    "featured": 7,
+    "created": "2026-12-12",
+    "soldOut": false,
+    "sizes": ["S", "M", "L", "XL", "XXL"],
+    "soldOutSizes": [],
+    "colors": [
+      { "id": "silver", "name": { "ar": "سيلفر", "en": "Silver" }, "hex": "#b9bcc4", "images": ["images/products/zip-steel-silver-1.svg", "images/products/zip-steel-silver-2.svg", "images/products/zip-steel-silver-3.svg"] },
+      { "id": "black", "name": { "ar": "أسود", "en": "Black" }, "hex": "#151517", "images": ["images/products/zip-steel-black-1.svg", "images/products/zip-steel-black-2.svg", "images/products/zip-steel-black-3.svg"] }
+    ],
+    "fabric": { "ar": "قطن مبطن ٤٢٠ جرام — ٨٠٪ قطن، ٢٠٪ بوليستر", "en": "420gsm brushed fleece — 80% cotton, 20% polyester" },
+    "fit": { "ar": "ريجولار", "en": "Regular" },
+    "sizeChart": [
+      { "size": "S", "chest": 106, "length": 66, "sleeve": 60 },
+      { "size": "M", "chest": 112, "length": 68, "sleeve": 62 },
+      { "size": "L", "chest": 118, "length": 70, "sleeve": 64 },
+      { "size": "XL", "chest": 124, "length": 72, "sleeve": 66 },
+      { "size": "XXL", "chest": 130, "length": 74, "sleeve": 68 }
+    ]
+  },
+  {
+    "id": "zip-midnight",
+    "category": "zip",
+    "name": { "ar": "هودي زيب ميدنايت", "en": "Zip Midnight Hoodie" },
+    "desc": {
+      "ar": "زيب كحلي غامق بسحّاب أسود مطفي، جيوب على الجنبين، وطبعة BOLD صغيرة على الصدر الشمال.",
+      "en": "Deep navy zip with a matte black puller, side pockets and a small BOLD print on the left chest."
+    },
+    "price": 780,
+    "featured": 4,
+    "created": "2026-11-28",
+    "soldOut": false,
+    "sizes": ["M", "L", "XL", "XXL"],
+    "soldOutSizes": ["M", "XL", "XXL"],
+    "colors": [
+      { "id": "navy", "name": { "ar": "كحلي", "en": "Navy" }, "hex": "#1f2a44", "images": ["images/products/zip-midnight-navy-1.svg", "images/products/zip-midnight-navy-2.svg", "images/products/zip-midnight-navy-3.svg"] },
+      { "id": "black", "name": { "ar": "أسود", "en": "Black" }, "hex": "#151517", "images": ["images/products/zip-midnight-black-1.svg", "images/products/zip-midnight-black-2.svg", "images/products/zip-midnight-black-3.svg"] }
+    ],
+    "fabric": { "ar": "قطن مبطن ٤٢٠ جرام — ٨٠٪ قطن، ٢٠٪ بوليستر", "en": "420gsm brushed fleece — 80% cotton, 20% polyester" },
+    "fit": { "ar": "ريجولار", "en": "Regular" },
+    "sizeChart": [
+      { "size": "M", "chest": 112, "length": 68, "sleeve": 62 },
+      { "size": "L", "chest": 118, "length": 70, "sleeve": 64 },
+      { "size": "XL", "chest": 124, "length": 72, "sleeve": 66 },
+      { "size": "XXL", "chest": 130, "length": 74, "sleeve": 68 }
+    ]
+  },
+  {
+    "id": "classic-onyx",
+    "category": "classic",
+    "name": { "ar": "هودي كلاسيك أونيكس", "en": "Classic Onyx Hoodie" },
+    "desc": {
+      "ar": "الهودي الأساسي: قَصّة كلاسيك، كابوشة مبطنة، ورباط قطني. قماش ٣٥٠ جرام يتلبس طول السنة.",
+      "en": "The basic: classic cut, lined hood, flat cotton drawcord, 350gsm fleece that works all year."
+    },
+    "price": 570,
+    "featured": 5,
+    "created": "2026-12-01",
+    "soldOut": false,
+    "sizes": ["S", "M", "L", "XL", "XXL"],
+    "soldOutSizes": [],
+    "colors": [
+      { "id": "black", "name": { "ar": "أسود", "en": "Black" }, "hex": "#151517", "images": ["images/products/classic-onyx-black-1.svg", "images/products/classic-onyx-black-2.svg", "images/products/classic-onyx-black-3.svg"] },
+      { "id": "white", "name": { "ar": "أبيض", "en": "White" }, "hex": "#f2f2f2", "images": ["images/products/classic-onyx-white-1.svg", "images/products/classic-onyx-white-2.svg", "images/products/classic-onyx-white-3.svg"] },
+      { "id": "navy", "name": { "ar": "كحلي", "en": "Navy" }, "hex": "#1f2a44", "images": ["images/products/classic-onyx-navy-1.svg", "images/products/classic-onyx-navy-2.svg", "images/products/classic-onyx-navy-3.svg"] }
+    ],
+    "fabric": { "ar": "قطن مبطن ٣٥٠ جرام — ١٠٠٪ قطن", "en": "350gsm brushed fleece — 100% cotton" },
+    "fit": { "ar": "كلاسيك", "en": "Classic" },
+    "sizeChart": [
+      { "size": "S", "chest": 104, "length": 65, "sleeve": 59 },
+      { "size": "M", "chest": 110, "length": 67, "sleeve": 61 },
+      { "size": "L", "chest": 116, "length": 69, "sleeve": 63 },
+      { "size": "XL", "chest": 122, "length": 71, "sleeve": 65 },
+      { "size": "XXL", "chest": 128, "length": 73, "sleeve": 67 }
+    ]
+  },
+  {
+    "id": "classic-fog",
+    "category": "classic",
+    "name": { "ar": "هودي كلاسيك فوج", "en": "Classic Fog Hoodie" },
+    "desc": {
+      "ar": "كلاسيك رمادي فاتح، نفس القَصّة الأساسية، وطبعة BOLD على الصدر بخط Unbounded. آخر الكمية.",
+      "en": "Classic in light grey, the same core cut, with a BOLD chest print set in Unbounded. Last of the run."
+    },
+    "price": 570,
+    "compareAt": 640,
+    "featured": 3,
+    "created": "2026-11-20",
+    "soldOut": true,
+    "sizes": ["M", "L", "XL"],
+    "soldOutSizes": ["M", "L", "XL"],
+    "colors": [
+      { "id": "silver", "name": { "ar": "رمادي فاتح", "en": "Light grey" }, "hex": "#b9bcc4", "images": ["images/products/classic-fog-silver-1.svg", "images/products/classic-fog-silver-2.svg", "images/products/classic-fog-silver-3.svg"] },
+      { "id": "white", "name": { "ar": "أبيض", "en": "White" }, "hex": "#f2f2f2", "images": ["images/products/classic-fog-white-1.svg", "images/products/classic-fog-white-2.svg", "images/products/classic-fog-white-3.svg"] }
+    ],
+    "fabric": { "ar": "قطن مبطن ٣٥٠ جرام — ١٠٠٪ قطن", "en": "350gsm brushed fleece — 100% cotton" },
+    "fit": { "ar": "كلاسيك", "en": "Classic" },
+    "sizeChart": [
+      { "size": "M", "chest": 110, "length": 67, "sleeve": 61 },
+      { "size": "L", "chest": 116, "length": 69, "sleeve": 63 },
+      { "size": "XL", "chest": 122, "length": 71, "sleeve": 65 }
+    ]
+  }
+]

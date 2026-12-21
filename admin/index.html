@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>BOLD — Admin</title>
+<meta name="theme-color" content="#0a0a0b">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<script>/* apply the saved theme/language before first paint */ (function(){try{var s=JSON.parse(localStorage.getItem('bold.store.v1')||'{}');if(s.theme==='light'){document.documentElement.dataset.theme='light';var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content','#f7f7f8');}if(s.lang==='en'){document.documentElement.lang='en';document.documentElement.dir='ltr';}}catch(e){}})();</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;700&family=Unbounded:wght@600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="admin.css">
+<script type="module" src="admin.js"></script>
+</head>
+<body>
+<header class="topbar">
+  <span class="topbar__brand">BOLD</span>
+  <span class="topbar__tag">admin</span>
+  <span class="topbar__spacer"></span>
+  <span class="chip" id="statusChip"><span class="dot"></span><span id="statusText">غير متصل</span></span>
+  <button class="btn btn--ghost btn--sm" id="signOutBtn" hidden>خروج</button>
+</header>
+
+<!-- ---------- connect ---------- -->
+<main class="connect" id="connectView">
+  <div class="card">
+    <h1>اربط المتجر بالريبو</h1>
+    <p>الأدمن بيكتب على GitHub مباشرة. التوكن بيقعد في المتصفح بتاعك بس.</p>
+
+    <div class="grid2">
+      <div class="field">
+        <label for="owner">GitHub user</label>
+        <input class="input" id="owner" autocomplete="username" placeholder="username" dir="ltr">
+      </div>
+      <div class="field">
+        <label for="repo">Repository</label>
+        <input class="input" id="repo" placeholder="bold-store" dir="ltr">
+      </div>
+    </div>
+    <div class="field">
+      <label for="branch">Branch</label>
+      <input class="input" id="branch" value="main" dir="ltr">
+    </div>
+    <div class="field">
+      <label for="token">Fine-grained token</label>
+      <input class="input" id="token" type="password" placeholder="github_pat_..." autocomplete="off" dir="ltr">
+    </div>
+
+    <button class="btn" id="connectBtn" style="width:100%">اتصل واختبر</button>
+
+    <details class="help">
+      <summary>إزاي تعمل توكن صح؟</summary>
+      <ol>
+        <li>GitHub → Settings → Developer settings → Personal access tokens → <strong>Fine-grained tokens</strong> → Generate new token.</li>
+        <li>Repository access: <strong>Only select repositories</strong> → اختار ريبو المتجر بس.</li>
+        <li>Permissions → Repository permissions → <strong>Contents: Read and write</strong>. مفيش أي صلاحية تانية محتاجة.</li>
+        <li>خد التوكن وحطه هنا. التوكن بيتبعت لـ api.github.com بس، ومش بيتسجل في أي log.</li>
+      </ol>
+    </details>
+    <p class="note" style="margin-top:14px">ملاحظة أمان: البيانات بتتخزن في localStorage المتصفح. لو حد تاني بيستخدم الجهاز، اعمل خروج بعد ما تخلص.</p>
+  </div>
+</main>
+
+<!-- ---------- app ---------- -->
+<div class="shell" id="appView" hidden>
+  <nav class="tabs" role="tablist" aria-label="أقسام الأدمن">
+    <button class="tab" role="tab" id="tab-products" aria-selected="true" aria-controls="panel-products" data-tab="products">المنتجات</button>
+    <button class="tab" role="tab" id="tab-categories" aria-selected="false" aria-controls="panel-categories" data-tab="categories">الأقسام</button>
+    <button class="tab" role="tab" id="tab-settings" aria-selected="false" aria-controls="panel-settings" data-tab="settings">الإعدادات</button>
+    <button class="tab" role="tab" id="tab-pages" aria-selected="false" aria-controls="panel-pages" data-tab="pages">الصفحات</button>
+  </nav>
+
+  <div>
+    <!-- products -->
+    <section class="panel is-on" id="panel-products" role="tabpanel" aria-labelledby="tab-products">
+      <div class="panel__head">
+        <h2 class="panel__title">المنتجات</h2>
+        <span class="panel__hint" id="productsHint"></span>
+        <span class="topbar__spacer"></span>
+        <button class="btn btn--sm" id="addProductBtn">+ منتج جديد</button>
+      </div>
+      <div id="productsList"></div>
+      <div id="productEditor" hidden></div>
+    </section>
+
+    <!-- categories -->
+    <section class="panel" id="panel-categories" role="tabpanel" aria-labelledby="tab-categories">
+      <div class="panel__head">
+        <h2 class="panel__title">الأقسام</h2>
+        <span class="panel__hint">٤ أقسام ثابتة: أوفر سايز، بوكسي، زيب، كلاسيك</span>
+      </div>
+      <div id="categoriesList"></div>
+      <button class="btn" id="saveCategoriesBtn" style="margin-top:8px">حفظ الأقسام</button>
+    </section>
+
+    <!-- settings -->
+    <section class="panel" id="panel-settings" role="tabpanel" aria-labelledby="tab-settings">
+      <div class="panel__head">
+        <h2 class="panel__title">الإعدادات</h2>
+        <span class="panel__hint">رقم الواتساب والرسالة بيغيروا زرار الواتساب في المتجر</span>
+      </div>
+      <div id="settingsForm"></div>
+      <button class="btn" id="saveSettingsBtn" style="margin-top:8px">حفظ الإعدادات</button>
+    </section>
+
+    <!-- pages -->
+    <section class="panel" id="panel-pages" role="tabpanel" aria-labelledby="tab-pages">
+      <div class="panel__head">
+        <h2 class="panel__title">الصفحات</h2>
+        <span class="panel__hint">الشحن، الاسترجاع، الخصوصية، الشروط، من نحن، تواصل</span>
+      </div>
+      <div id="pagesList"></div>
+      <div id="pageEditor" hidden></div>
+    </section>
+  </div>
+</div>
+
+<div class="toast-wrap" id="toastWrap" aria-live="polite"></div>
+</body>
+</html>
